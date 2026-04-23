@@ -1,0 +1,132 @@
+.container {
+  padding: 40px 3%;
+  background-color: #fdfaf7;
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.titleArea h3 {
+  font-size: 1.7rem;
+  color: #333;
+  margin: 0;
+}
+
+.titleArea p {
+  color: #777;
+  margin-top: 5px;
+}
+
+.tableCard {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  overflow-x: auto;
+  border: 1px solid #eee;
+}
+
+.appTable {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1000px;
+}
+
+.appTable th {
+  background: #f9fafb;
+  padding: 15px;
+  text-align: left;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #888;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #eee;
+}
+
+.row {
+  border-bottom: 1px solid #f1f1f1;
+  transition: background 0.2s;
+}
+
+.row:hover { background: #fffaf5; }
+
+.appTable td {
+  padding: 15px;
+  vertical-align: middle;
+}
+
+/* Cell Layouts */
+.voterBox, .electionBox, .locationBox, .symbolBox {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.name { font-weight: 700; color: #2d2d2d; }
+.subText { font-size: 0.75rem; color: #999; }
+.voterId { font-size: 0.8rem; color: #ff9933; font-weight: bold; }
+
+.dateTag { font-size: 0.8rem; color: #666; background: #eee; padding: 2px 6px; border-radius: 4px; width: fit-content; margin-top: 4px;}
+
+.bold { font-weight: 600; font-size: 0.9rem; }
+
+.signName { font-weight: 700; color: #444; text-transform: uppercase; font-size: 0.85rem; }
+
+.viewLink, .proofBtn {
+  font-size: 0.75rem;
+  color: #ff9933;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.proofBtn {
+  background: #fffaf5;
+  border: 1px solid #ff9933;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+/* Badges */
+.statusBadge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.status0 { background: #fff3e0; color: #ef6c00; } /* Pending */
+.status1 { background: #e8f5e9; color: #2e7d32; } /* Accepted */
+.status2 { background: #ffebee; color: #c62828; } /* Rejected */
+.status3 { background: #e3f2fd; color: #1565c0; } /* Paid */
+
+/* Actions */
+.actionBtns {
+  display: flex;
+  gap: 8px;
+}
+
+.approveBtn, .rejectBtn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+  color: white;
+}
+
+.approveBtn { background: #2e7d32; }
+.rejectBtn { background: #c62828; }
+
+.approveBtn:hover { background: #1b5e20; transform: scale(1.1); }
+.rejectBtn:hover { background: #b71c1c; transform: scale(1.1); }
+
+.lockIcon { font-size: 0.75rem; color: #ccc; font-style: italic; }
+
+.centered { text-align: center; padding: 100px; color: #888; }

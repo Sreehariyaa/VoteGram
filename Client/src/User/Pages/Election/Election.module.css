@@ -1,0 +1,145 @@
+.pageWrapper {
+  padding: 60px 5%;
+  background-color: #fdfaf7; /* Matching your site background */
+  min-height: 100vh;
+}
+
+.headerSection {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #888;
+  font-size: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Grid Layout */
+.ballotGrid {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* Luxury Ballot Card */
+.ballotCard {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  border: 1px solid #f0f0f0;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ballotCard:hover {
+  transform: translateY(-10px);
+  border-color: #ff9933;
+  box-shadow: 0 15px 35px rgba(255, 153, 51, 0.1);
+}
+
+/* Candidate Symbol Styling */
+.symbolWrapper {
+  width: 90px;
+  height: 90px;
+  background: #fff8f1;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  border: 2px solid #fff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.symbolImg {
+  width: 70%;
+  height: 70%;
+  object-fit: contain;
+}
+
+.symbolPlaceholder {
+  font-size: 2rem;
+  color: #ff9933;
+  font-weight: 800;
+}
+
+/* Text Styling */
+.candidateInfo {
+  margin-bottom: 25px;
+}
+
+.candidateName {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #2d2d2d;
+  margin: 0 0 5px 0;
+}
+
+.signName {
+  font-size: 0.85rem;
+  color: #ff9933; /* Saffron Accent */
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Vote Button */
+.voteBtn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  background: #2d2d2d; /* Professional dark button */
+  color: white;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.voteBtn:hover {
+  background: #ff9933; /* Turns saffron on hover */
+  box-shadow: 0 5px 15px rgba(255, 153, 51, 0.3);
+}
+
+/* Empty State */
+.noCandidates {
+  grid-column: 1 / -1;
+  padding: 100px;
+  background: white;
+  border-radius: 20px;
+  text-align: center;
+  color: #999;
+}
+
+.noCandidates .icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.centered {
+  text-align: center;
+  padding: 100px;
+  font-size: 1.2rem;
+  color: #888;
+}
+
+@media (max-width: 600px) {
+  .ballotGrid { grid-template-columns: 1fr; }
+}

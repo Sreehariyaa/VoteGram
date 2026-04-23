@@ -1,0 +1,50 @@
+.layoutContainer {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden; /* Prevents the whole page from scrolling */
+  background-color: #f4f7fe; /* Soft dashboard background */
+}
+
+.sidebarWrapper {
+  height: 100%;
+  flex-shrink: 0; /* Prevents sidebar from squishing */
+  border-right: 1px solid #e0e0e0;
+}
+
+.mainWrapper {
+  flex-grow: 1; /* Occupies all remaining horizontal space */
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.navbarWrapper {
+  width: 100%;
+  flex-shrink: 0;
+  z-index: 10;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+}
+
+.routeContent {
+  flex-grow: 1;
+  padding: 30px;
+  overflow-y: auto; /* This enables scrolling for AdminRoutes only */
+  scroll-behavior: smooth;
+}
+
+/* Optional: Custom Scrollbar for a premium look */
+.routeContent::-webkit-scrollbar {
+  width: 6px;
+}
+
+.routeContent::-webkit-scrollbar-thumb {
+  background: #cbd5e0;
+  border-radius: 10px;
+}
+
+.routeContent::-webkit-scrollbar-thumb:hover {
+  background: #ff9933; /* Matches your Votegram theme */
+}

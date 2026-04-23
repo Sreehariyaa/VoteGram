@@ -1,0 +1,143 @@
+.registerPage {
+  background-color: #fdfaf7;
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.registerCard {
+  background: #ffffff;
+  width: 100%;
+  max-width: 850px;
+  padding: 3rem;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f0f0f0;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.header h2 {
+  font-size: 2rem;
+  color: #2d2d2d;
+  margin-bottom: 0.5rem;
+}
+
+.header span {
+  color: #ff9933;
+  font-weight: 800;
+}
+
+.sectionGroup {
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px dashed #eee;
+}
+
+.sectionGroup h4 {
+  color: #ff9933;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.inputBox {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.inputBox label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #4b5563;
+}
+
+.inputBox input, 
+.inputBox select, 
+.inputBox textarea {
+  padding: 0.8rem;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: 0.2s;
+}
+
+.inputBox input:focus, 
+.inputBox select:focus {
+  border-color: #ff9933;
+}
+
+.genderContainer {
+  margin-top: 1rem;
+}
+
+.radioGroup {
+  display: flex;
+  gap: 2rem;
+  margin-top: 0.5rem;
+}
+
+.radioLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.fileBox {
+  background: #fff9f4;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ffdec0;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.primaryBtn {
+  flex: 2;
+  background: #ff9933;
+  color: white;
+  border: none;
+  padding: 1rem;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.secondaryBtn {
+  flex: 1;
+  background: #f3f4f6;
+  color: #4b5563;
+  border: none;
+  padding: 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primaryBtn:hover { background: #e67e22; }
+
+@media (max-width: 600px) {
+  .grid { grid-template-columns: 1fr; }
+  .registerCard { padding: 1.5rem; }
+}

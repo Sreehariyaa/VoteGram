@@ -1,0 +1,131 @@
+.container {
+  animation: fadeIn 0.4s ease-out;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.header h2 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #1a202c;
+  margin: 0;
+}
+
+.header p {
+  color: #718096;
+  margin-top: 4px;
+  font-size: 0.95rem;
+}
+
+.refreshBtn {
+  background: #f7fafc;
+  border: 1px solid #e2e8f0;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.refreshBtn:hover { background: #edf2f7; }
+
+/* Table Styling */
+.tableWrapper {
+  background: white;
+  border-radius: 20px;
+  border: 1px solid #edf2f7;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+}
+
+.modernTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.modernTable th {
+  background: #f8fafc;
+  padding: 16px 24px;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #a0aec0;
+  text-transform: uppercase;
+}
+
+.modernTable td {
+  padding: 18px 24px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+/* Agent Info Column */
+.agentInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.name { font-weight: 700; color: #2d3748; }
+.email { font-size: 0.8rem; color: #718096; }
+
+.districtBadge {
+  background: #ebf4ff;
+  color: #3182ce;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+/* ID Grid Layout */
+.idGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.idGrid small { color: #a0aec0; font-size: 0.75rem; }
+.idGrid strong { color: #4a5568; margin-left: 4px; }
+
+/* Status Pills */
+.statusPill {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.statusPending { background: #fffaf0; color: #dd6b20; border: 1px solid #feebc8; }
+.statusAccepted { background: #f0fff4; color: #38a169; border: 1px solid #c6f6d5; }
+.statusRejected { background: #fff5f5; color: #e53e3e; border: 1px solid #fed7d7; }
+
+/* Action Buttons */
+.actions { text-align: right; }
+.btnGroup { display: flex; gap: 8px; justify-content: flex-end; }
+
+.acceptBtn, .rejectBtn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  transition: 0.2s;
+}
+
+.acceptBtn { background: #111; color: white; }
+.acceptBtn:hover { background: #38a169; }
+
+.rejectBtn { background: #f7fafc; color: #e53e3e; }
+.rejectBtn:hover { background: #e53e3e; color: white; }
+
+.completedText { font-size: 0.8rem; color: #cbd5e0; font-style: italic; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

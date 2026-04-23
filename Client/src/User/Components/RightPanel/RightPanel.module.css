@@ -1,0 +1,130 @@
+.rightPanel {
+  width: 300px;
+  height: 100vh;
+  background: #ffffff;
+  border-left: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  padding: 30px 20px;
+  position: sticky;
+  top: 0;
+}
+
+.panelTitle {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #333;
+  margin-bottom: 25px;
+  padding-left: 10px;
+}
+
+/* Scrollable Container */
+.feedContainer {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-right: 5px;
+  scrollbar-width: none; /* Firefox */
+}
+
+.feedContainer::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
+
+/* Luxury Card Style */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid #f2f2f2;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.card h4 {
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+  color: #2d2d2d;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cardBody p {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 6px 0;
+}
+
+/* Pulse Animation for Live feel */
+.livePulse {
+  width: 8px;
+  height: 8px;
+  background: #ff4d4d;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 0 rgba(255, 77, 77, 0.4);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(255, 77, 77, 0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(255, 77, 77, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(255, 77, 77, 0); }
+}
+
+/* Tag Cloud Styling */
+.tagCloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  background: #fff5eb;
+  color: #ff9933;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.tag:hover {
+  background: #ff9933;
+  color: #fff;
+}
+
+/* Notice Styling */
+.noticeCard {
+  background: #fff9f9;
+  border-color: #ffeaea;
+}
+
+.noticeItem {
+  font-size: 0.8rem;
+  padding: 8px 0;
+  border-bottom: 1px dashed #ffdcdc;
+  color: #555;
+}
+
+.noticeItem:last-child { border-bottom: none; }
+
+.footerInfo {
+  margin-top: 20px;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.footerInfo p {
+  font-size: 0.7rem;
+  color: #bbb;
+  font-weight: 600;
+}

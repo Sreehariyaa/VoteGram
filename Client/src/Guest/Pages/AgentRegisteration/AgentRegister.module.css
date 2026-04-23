@@ -1,0 +1,188 @@
+.container {
+  padding: 40px 5%;
+  background-color: #fdfaf7;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.formCard {
+  background: #ffffff;
+  width: 100%;
+  max-width: 950px;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f0f0f0;
+}
+
+.formHeader {
+  margin-bottom: 2rem;
+  border-left: 4px solid #ff9933;
+  padding-left: 15px;
+}
+
+.formHeader h3 {
+  font-size: 1.6rem;
+  color: #333;
+  margin: 0;
+}
+
+.formHeader p {
+  color: #777;
+  font-size: 0.9rem;
+  margin-top: 5px;
+}
+
+.gridForm {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.inputBoxFull {
+ grid-column: 1 / -1; /* Spans across all grid columns */
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.5rem;
+}
+
+.fieldLabel {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #555;
+  margin-bottom: 10px; /* Replaces the <br /> for cleaner spacing */
+}
+
+.fullTextArea {
+  width: 100%;
+  min-height: 100px; /* Adjust this to your preferred default height */
+  padding: 0.8rem;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: inherit; /* Ensures it matches the rest of the form */
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  
+  /* CRITICAL: Prevents user from manual resizing */
+  resize: none; 
+  
+  background-color: #fff;
+}
+
+.fullTextArea:focus {
+  border-color: #ff9933;
+  box-shadow: 0 0 0 3px rgba(255, 153, 51, 0.1);
+  background-color: #fffaf5;
+}
+
+/* Optional: Placeholder styling */
+.fullTextArea::placeholder {
+  color: #aaa;
+  font-style: italic;
+}
+
+.inputBox label, 
+.genderBox label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.inputBox input, 
+.inputBox select, 
+.inputBox textarea {
+  width: 90%;
+  padding: 0.75rem;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.inputBox input:focus, 
+.inputBox select:focus {
+  border-color: #ff9933;
+}
+
+.genderBox {
+  grid-column: span 2;
+}
+
+.radioGroup {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 8px;
+}
+
+.radioLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.actions {
+  grid-column: span 3;
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #eee;
+}
+
+.saveBtn {
+  background: #ff9933;
+  color: white;
+  border: none;
+  padding: 0.8rem 2.5rem;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.saveBtn:hover {
+  background: #e67e22;
+}
+
+.resetBtn {
+  background: #f1f1f1;
+  color: #555;
+  border: none;
+  padding: 0.8rem 2.5rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hint {
+  display: block;
+  color: #999;
+  font-size: 0.75rem;
+  margin-top: 4px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .gridForm {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .inputBoxFull, .genderBox, .actions {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .gridForm {
+    grid-template-columns: 1fr;
+  }
+  .inputBoxFull, .genderBox, .actions {
+    grid-column: span 1;
+  }
+}

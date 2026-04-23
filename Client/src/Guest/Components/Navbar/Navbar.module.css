@@ -1,0 +1,119 @@
+.navbar {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 2px solid #fff5eb; /* Light saffron bottom border */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+     border-bottom: 3px solid #ff9933; /* Saffron bottom accent */
+
+}
+
+.navContainer {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logoLink {
+  text-decoration: none;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 38px;
+  width: auto;
+}
+
+.logoText {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #2d2d2d;
+  letter-spacing: -0.8px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.logoText span {
+  color: #ff9933; /* The Saffron Vibe */
+}
+
+.linkmain {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.navLink {
+  text-decoration: none;
+  color: #4b5563;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: color 0.2s ease;
+  position: relative;
+}
+
+.navLink:hover {
+  color: #ff9933;
+}
+
+/* Creating an underline effect on hover */
+.navLink::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: #ff9933;
+  transition: width 0.3s;
+}
+
+.navLink:hover::after {
+  width: 100%;
+}
+
+.navLinkBtn {
+  text-decoration: none;
+  background-color: #ff9933;
+  color: white;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(255, 153, 51, 0.2);
+}
+
+.navLinkBtn:hover {
+  background-color: #e67e22;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 15px rgba(255, 153, 51, 0.3);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .linkmain {
+    gap: 1.2rem;
+  }
+  
+  .navLink {
+    display: none; /* Consider a hamburger menu for mobile later */
+  }
+
+  .logoText {
+    font-size: 1.2rem;
+  }
+}

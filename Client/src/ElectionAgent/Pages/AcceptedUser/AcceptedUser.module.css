@@ -1,0 +1,134 @@
+.container {
+  padding: 40px 5%;
+  background-color: #fdfaf7;
+  min-height: 100vh;
+}
+
+.pageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.titleBox h3 {
+  font-size: 1.8rem;
+  color: #2d2d2d;
+  margin: 0;
+}
+
+.titleBox p {
+  color: #777;
+  margin-top: 5px;
+}
+
+.countBadge {
+  background: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: 1.5px solid #ff9933;
+  color: #333;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(255, 153, 51, 0.05);
+}
+
+.tableCard {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+  border: 1px solid #f0f0f0;
+  overflow: hidden;
+}
+
+.voterTable {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.voterTable th {
+  background-color: #fcfcfc;
+  padding: 18px 20px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #999;
+  border-bottom: 2px solid #f1f1f1;
+}
+
+.row {
+  transition: background 0.2s;
+}
+
+.row:hover {
+  background-color: #fffaf5; /* Saffron hover tint */
+}
+
+.voterTable td {
+  padding: 20px;
+  border-bottom: 1px solid #f8f8f8;
+  color: #444;
+  font-size: 0.95rem;
+}
+
+.nameCell {
+  font-weight: 700;
+  color: #2d2d2d;
+}
+
+.idCell {
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 700;
+  color: #ff9933;
+}
+
+.sectionInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.mainSection {
+  font-weight: 500;
+}
+
+.subSection {
+  font-size: 0.75rem;
+  color: #999;
+  font-style: italic;
+}
+
+.wardCell {
+  font-weight: 600;
+  color: #555;
+}
+
+.statusCol {
+  text-align: center;
+}
+
+.verifiedBadge {
+  color: #2e7d32;
+  background: #e8f5e9;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.noData {
+  padding: 60px;
+  text-align: center;
+  color: #aaa;
+}
+
+.centeredMsg {
+  padding: 100px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .voterTable { font-size: 0.85rem; }
+  .container { padding: 20px 2%; }
+}

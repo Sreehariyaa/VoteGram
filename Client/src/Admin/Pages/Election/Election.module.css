@@ -1,0 +1,150 @@
+.container {
+  animation: fadeIn 0.4s ease;
+}
+
+.header h2 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #111;
+  margin: 0;
+}
+
+.header p {
+  color: #666;
+  font-size: 0.95rem;
+  margin-top: 5px;
+}
+
+.formCard {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  border: 1px solid #f0f0f0;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+  margin: 30px 0;
+}
+
+.electionForm {
+  display: flex;
+  gap: 20px;
+  align-items: flex-end;
+}
+
+.inputBox {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.inputBox label {
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: #ff9933; /* Saffron Accent */
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.inputBox input {
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1.5px solid #eee;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.inputBox input:focus {
+  border-color: #ff9933;
+  box-shadow: 0 0 0 4px rgba(255, 153, 51, 0.1);
+}
+
+.saveBtn {
+  background: #111;
+  color: #fff;
+  padding: 13px 25px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.saveBtn:hover { background: #ff9933; }
+
+/* Table Elements */
+.tableWrapper {
+  background: white;
+  border-radius: 20px;
+  border: 1px solid #f0f0f0;
+  overflow: hidden;
+}
+
+.modernTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.modernTable th {
+  background: #fafafa;
+  padding: 18px 25px;
+  text-align: left;
+  font-size: 0.75rem;
+  color: #999;
+  text-transform: uppercase;
+}
+
+.modernTable td {
+  padding: 20px 25px;
+  border-bottom: 1px solid #f8f8f8;
+  font-size: 0.95rem;
+}
+
+.boldDate { font-weight: 700; color: #1a1a1a; }
+
+/* Status Badges */
+.badgePending {
+  background: #fff8f1;
+  color: #ff9933;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border: 1px solid #ffe8cc;
+}
+
+.badgeSuccess {
+  background: #f0fdf4;
+  color: #16a34a;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border: 1px solid #dcfce7;
+}
+
+.rowDeclared { background-color: #fafafa; opacity: 0.8; }
+
+.resultBtn {
+  background: #111;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: none;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.resultBtn:disabled {
+  background: #eee;
+  color: #aaa;
+  cursor: not-allowed;
+}
+
+.resultBtn:hover:not(:disabled) { background: #ff9933; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

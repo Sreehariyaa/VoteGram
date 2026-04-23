@@ -1,0 +1,75 @@
+.layoutContainer {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden; /* Prevent the whole page from scrolling */
+  background-color: #fdfaf7; /* Minimal luxury off-white */
+}
+
+.mainWrapper {
+  display: grid;
+  grid-template-columns: 260px 1fr 300px; /* Sidebar, Content, RightPanel */
+  height: calc(100vh - 80px); /* Subtract Navbar height */
+  overflow: hidden;
+}
+
+.sidebarArea {
+  background: #fff;
+  border-right: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.contentArea {
+  position: relative;
+  background-color: #fdfaf7;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.scrollContainer {
+  flex: 1;
+  overflow-y: auto;
+  padding: 30px;
+  /* Custom scrollbar for a luxury feel */
+  scrollbar-width: thin;
+  scrollbar-color: #ff9933 transparent;
+}
+
+/* Chrome/Safari scrollbar styling */
+.scrollContainer::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollContainer::-webkit-scrollbar-thumb {
+  background: rgba(255, 153, 51, 0.2);
+  border-radius: 10px;
+}
+
+.scrollContainer::-webkit-scrollbar-thumb:hover {
+  background: #ff9933;
+}
+
+.rightPanelArea {
+  background: #fff;
+  border-left: 1px solid rgba(0, 0, 0, 0.05);
+  display: block;
+}
+
+/* Responsive: Hide right panel on tablets, hide sidebar on mobile */
+@media (max-width: 1200px) {
+  .mainWrapper {
+    grid-template-columns: 260px 1fr;
+  }
+  .rightPanelArea {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .mainWrapper {
+    grid-template-columns: 80px 1fr;
+  }
+  .sidebarArea {
+    width: 80px;
+  }
+}

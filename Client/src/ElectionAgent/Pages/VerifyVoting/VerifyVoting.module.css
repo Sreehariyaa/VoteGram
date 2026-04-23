@@ -1,0 +1,111 @@
+.pageContainer {
+  padding: 40px 4%;
+  background-color: #fdfaf7;
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.titleInfo h2 {
+  font-size: 1.8rem;
+  color: #2d2d2d;
+  margin: 0;
+}
+
+.statusBox {
+  background: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid #ff9933;
+  font-size: 0.9rem;
+}
+
+.tableWrapper {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  overflow: hidden;
+}
+
+.verifyTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.verifyTable th {
+  background: #f9fafb;
+  padding: 15px 20px;
+  text-align: left;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #888;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #eee;
+}
+
+.verifyTable td {
+  padding: 18px 20px;
+  border-bottom: 1px solid #f2f2f2;
+  vertical-align: middle;
+}
+
+.verifiedRow {
+  background-color: #f8fff9;
+}
+
+/* Cell UI */
+.voterBox, .electionBox, .wardBox {
+  display: flex;
+  flex-direction: column;
+}
+
+.voterName { font-weight: 700; font-size: 1rem; color: #333; }
+.voterId { color: #ff9933; font-family: monospace; font-weight: bold; font-size: 0.85rem; }
+
+.electionName { font-weight: 600; color: #555; }
+.electionDate { font-size: 0.75rem; color: #999; }
+
+.wardBox small { color: #aaa; text-transform: uppercase; font-size: 0.7rem; }
+
+/* Status Badge */
+.statusBadge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.statusPending { background: #fff3e0; color: #ef6c00; }
+.statusVerified { background: #e8f5e9; color: #2e7d32; }
+
+/* Button */
+.verifyBtn {
+  background: #ff9933;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.verifyBtn:hover {
+  background: #e67e22;
+  transform: translateY(-1px);
+}
+
+.successTick {
+  color: #2e7d32;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.centerText { text-align: center; }
+.centered { text-align: center; padding: 100px; font-weight: 600; }
+.empty { padding: 60px; text-align: center; color: #999; }

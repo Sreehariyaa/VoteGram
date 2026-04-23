@@ -1,0 +1,209 @@
+.feedPage {
+  background-color: #fafafa;
+  min-height: 100vh;
+  padding: 30px 0;
+}
+
+.feedContainer {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.postCard {
+  background: #ffffff;
+  border: 1px solid #efefef;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(9, 9, 9, 0.704);
+   border-bottom: 3px solid #ff9933; 
+   border-top: 3px solid #ff9933;
+   border-left: 3px solid #ff9933;
+   border-right: 3px solid #ff9933; 
+} 
+
+
+
+/* Header */
+.postHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px; /* Matching Sidebar style */
+  object-fit: cover;
+  border: 1px solid #f0f0f0;
+}
+
+.headerInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.username {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #262626;
+}
+
+.wardBadge {
+  font-size: 0.7rem;
+  color: #ff9933; /* Saffron Accent */
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.liveDot {
+  width: 8px;
+  height: 8px;
+  background: #10b981;
+  border-radius: 50%;
+}
+
+/* Image */
+.imageContainer {
+  width: 100%;
+  background: #f8f8f8;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+}
+
+.postImage {
+  width: 100%;
+  display: block;
+}
+
+.textPostPlaceholder {
+  padding: 60px 40px;
+  text-align: center;
+  width: 100%;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #555;
+  background: linear-gradient(135deg, #fff5eb 0%, #ffffff 100%);
+}
+
+/* Actions */
+.actionSection {
+  padding: 12px 16px;
+}
+
+.iconRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.actionBtn {
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.1s;
+}
+
+.actionBtn:active { transform: scale(1.2); }
+.activeLike { color: #ff4d4d; }
+
+.likesDisplay {
+  font-weight: 800;
+  font-size: 0.85rem;
+  color: #262626;
+}
+
+/* Caption */
+.caption {
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.captionUser {
+  font-weight: 800;
+  margin-right: 8px;
+  color: #262626;
+}
+
+.electionMeta {
+  display: block;
+  color: #999;
+  font-size: 0.75rem;
+  margin-top: 4px;
+}
+
+/* Comments */
+.commentArea {
+  border-top: 1px solid #fafafa;
+}
+
+.commentList {
+  padding: 8px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.commentRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  font-size: 0.8rem;
+}
+
+.commentRow p { margin: 0; color: #444; }
+.commentUser { font-weight: 700; margin-right: 6px; color: #262626; }
+
+.delBtn {
+  background: none;
+  border: none;
+  color: #ddd;
+  cursor: pointer;
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.delBtn:hover { color: #ff4d4d; }
+
+/* Input Wrapper */
+.inputWrapper {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.inputWrapper input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 0.85rem;
+  background: transparent;
+}
+
+.inputWrapper button {
+  background: none;
+  border: none;
+  color: #ff9933; /* Saffron Post Button */
+  font-weight: 800;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.inputWrapper button:disabled { opacity: 0.3; }
+
+.loader { text-align: center; color: #ff9933; padding: 20px; font-weight: 700; }
+.centered { text-align: center; padding: 50px; color: #999; }
